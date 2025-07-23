@@ -1,0 +1,58 @@
+body {
+    color: #fff;
+    background-color: #000;
+    text-size-adjust: none;
+    margin: 0px;
+    padding: 0px;
+
+    font-family: Monospace;
+    font-size: 13px;
+}
+
+#info {
+    position: absolute;
+    top: 10px;
+    width: 100%;
+    color: #ffffff;
+    padding: 5px 0px;
+    text-align: center;
+    z-index: 100;
+}
+
+#loading { font-weight: bold; background: #fa0; color: #fff; padding: 0.25em 1em; position: absolute; top: 0px; right: 0px; z-index: 200 }
+
+a {
+    color: #0080ff;
+    text-decoration: none;
+}
+
+a:hover {
+    color: #ff0080;
+}
+
+.hotkey {
+    color: #fa0;
+}
+
+#progressbar {
+    width: 700px;
+    height: 20px;
+    background: rgb(0,0,0);
+    position: absolute; left: calc(50% - 350px); top: calc(50% - 10px);
+    z-index: 1000;
+}
+
+#progressloaded {
+    width: 0px;
+    height: 20px;
+    background: rgb(255,255,255);
+}
+
+#physicsFPS { position: absolute; top:10px; left: 5px; color: #aaa; opacity: 0.9;
+              padding:0 0 3px 3px;
+              font-family: Helvetica,Arial,sans-serif; font-size:9px; font-weight:bold; line-height:15px }
+
+#stats { position: absolute; top:10px; left: 5px }
+#stats #fps { background: transparent !important }
+#stats #fps #fpsText { color: #aaa !important }
+#stats #fps #fpsGraph { display: none }
