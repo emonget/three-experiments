@@ -9,6 +9,6 @@ The last version of `three` that was identified as the closest to `XG` was `0.93
 ## Current state
 
 3 versions are currently supported:
-- [original version](public/animation_physics_level.html) use [link](http://localhost:5173/animation_physics_level.html)
-- `refactored version`: using same engine code as original but refactored to be splitted in several files [lib directory](src/canyon-demo/lib/) 
-- `patched version`:based on same files as the refactored version, but with live patching applied at runtime to attempt to switch from custom XG renderer to official three version 93 
+- [original version](public/animation_physics_level.html) at [/animation_physics_level.html](http://localhost:5173/animation_physics_level.html)
+- `refactored version`: using same engine code as original but refactored to be splitted in several files [lib directory](src/canyon-demo/lib/) at [/?version=refactored](http://localhost:5174/?version=refactored)
+- `patched version`:based on same files as the refactored version, but with live patching applied at runtime to attempt to switch from custom XG renderer to three renderer at [/](http://localhost:5174/)
